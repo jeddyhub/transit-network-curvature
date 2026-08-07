@@ -1,0 +1,5 @@
+u,v,u_name,v_name,post_flow_length,routes
+N43,N30,Core 0-3,Branch 6 stop 1,0.1329756079468698,BR6
+N76,N15,Core 5-1,Branch 3 stop 1,0.10237246107938701,BR3
+N30,N31,Branch 6 stop 1,Branch 6 stop 2,0.1157359024260547,BR6
+N31,N32,Branch 6 stop 2,Branch 6 stop 3,0.10771918639850701,BR6
